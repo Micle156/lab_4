@@ -2,6 +2,7 @@ import random
 
 from .errors import InvalidTypeError, InvalidValueError
 
+
 def validation(len_arr):
     if isinstance(len_arr, bool) or not isinstance(len_arr, int):
         raise InvalidTypeError("длина массива должна быть целым числом")

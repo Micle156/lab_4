@@ -1,5 +1,6 @@
 from .errors import InvalidTypeError
 
+
 def bubble_sort(arr):
     if not isinstance(arr, list):
         raise InvalidTypeError("сортировка работает для массива")
