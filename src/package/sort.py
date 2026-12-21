@@ -15,8 +15,11 @@ def bubble_sort(arr):
     return arr
 
 def merge_sort_valid(arr):
-    if len(arr) <= 1:
-        return arr
+    if len(arr) == 0:
+        return []
+    if len(arr) == 1:
+        arr_c = arr.copy()
+        return arr_c
     mid = len(arr) // 2
     left = merge_sort_valid(arr[:mid])
     right = merge_sort_valid(arr[mid:])
