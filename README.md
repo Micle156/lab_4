@@ -3,6 +3,7 @@
 ```text
 lab_4/
 ├── src/
+|   ├── benchmark.csv       # отчет в CSV файле  
 │   └── package/
 │       ├── __init__.py
 │       ├── __main__.py     # точка входа

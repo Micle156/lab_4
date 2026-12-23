@@ -21,8 +21,8 @@ ALGORITHMS = {
 }
 
 ALGO_SIZE = {
-    "bubble": [100, 1000],
+    "bubble": [100, 1000, 10000],
     "merge": [100, 1000, 10000],
 }
 
-SEED = 42
+SEED = 40
